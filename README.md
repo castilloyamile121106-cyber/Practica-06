@@ -4,7 +4,7 @@ Este repositorio contiene una implementación en Python de un **Generador Congru
 
 Este tipo de algoritmos y pruebas son fundamentales en áreas como la simulación de sistemas, métodos de Montecarlo y criptografía básica.
 
-## 🚀 Características
+##  Características
 
 El script incluye las siguientes funcionalidades:
 
@@ -14,7 +14,7 @@ El script incluye las siguientes funcionalidades:
 4. **Prueba de Póker:** Analiza la independencia analizando la frecuencia de combinaciones de dígitos en los decimales (pares, tercias, full, póker, etc.).
 5. **Prueba de Corridas arriba y abajo:** Verifica la aleatoriedad e independencia analizando las rachas o secuencias crecientes y decrecientes de los datos.
 
-## 📊 Estructura del Código
+##  Estructura del Código
 
 El archivo principal cuenta con las siguientes funciones:
 
@@ -26,7 +26,7 @@ El archivo principal cuenta con las siguientes funciones:
 * `pruebaPoker(numeros)`: Cuenta las frecuencias de las categorías de póker observadas.
 * `pruebaCorridas(numeros)`: Realiza el test de corridas (rachas ascendentes y descendentes).
 
-## 🛠️ Requisitos e Instalación
+##  Requisitos e Instalación
 
 Este proyecto no requiere de bibliotecas de terceros, ya que está construido utilizando únicamente la biblioteca estándar de Python.
 
@@ -41,7 +41,7 @@ Este proyecto no requiere de bibliotecas de terceros, ya que está construido ut
    python --version
    ```
 
-## 💻 Uso
+##  Uso
 
 Para ejecutar el generador junto con las pruebas estadísticas preconfiguradas, simplemente ejecuta el archivo script:
 
@@ -57,6 +57,3 @@ El bloque principal (`__main__`) viene configurado por defecto con los siguiente
 * **Módulo ($m$):** `512`
 * **Cantidad de números:** `20`
 
-## 📝 Licencia
-
-Este proyecto está bajo la Licencia MIT. Siéntete libre de usarlo, modificarlo y adaptarlo a tus necesidades académicas o profesionales.
